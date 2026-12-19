@@ -23,6 +23,10 @@ I used a labeled email dataset from Hugging Face, cleaned the data, and tested b
 | Logistic Regression | 97.57% |
 | Keyword Detector | 67.74% |
 
+## Results Visualization
+
+![Accuracy Comparison](accuracy_comparison.png)
+
 The machine learning model performed better at identifying phishing-labeled emails, but it still made mistakes. This was a class experiment using email text, not a finished real-world phishing detection tool.
 
 ## Technologies
